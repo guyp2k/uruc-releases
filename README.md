@@ -15,6 +15,7 @@ This repository holds signed release builds only.
 <img src="screenshots/weather-114.png" width="220" alt="Control with the weather pill open: the temperature in the title line and a drop-down of the forecast rows chosen in Settings, each with its time, sky, temperature and rain chance">
 <img src="screenshots/camera-114.png" width="220" alt="Control, Pages: a camera filling the player card, with a button to open it full screen">
 <img src="screenshots/entities-114.png" width="220" alt="Entities, its own tab: one search and filter field, then each entity type as a tinted card with an icon, its count in a pill and its entities inside, with their state and power buttons, above the five icon tabs">
+<img src="screenshots/integrations-115.png" width="220" alt="Integrations, its own tab: one search and filter field, then the integrations that are set up, each with its icon on a rounded tile, its name, version and developer, and whether it is connected">
 <img src="screenshots/light-108.png" width="220" alt="A light's sheet: its name, state and power button, then Brightness on a dark to color track, Color on a rainbow track, Saturation from white to the color, and White from Cool to Warm, each with a ring handle">
 <img src="screenshots/settings-114.png" width="220" alt="Settings: Remotes, Appearance, Security, Status, Utilities and About cards, with Status open showing a battery ring and the connection, charge, charger and power mode">
 <img src="screenshots/remotes-114.png" width="220" alt="Settings, Remotes: one card per remote with a green ring while connected, a Home badge, its address and model, and a dashed Add Remote tile">
@@ -62,7 +63,7 @@ With the Android SDK: `apksigner verify --print-certs uruc-<version>.apk`. The `
 - **Modes:** an activity whose pages show only cameras opens straight on its pages. Long press an activity's name, or its Pad, Touchpad and Pages switch, to choose which modes it shows.
 - **Pages loop:** swipe back from an activity's first page to reach its last.
 - **Cameras:** a camera on an activity page fills the player card. Tap it to open it full screen; it follows the live picture and you can pinch to zoom.
-- **Tabs:** five icon-only tabs along the bottom: Home, Control, Entities (every entity on the remote by type), Integrations (each with its state) and Settings. Entities and Integrations each have one search and filter field.
+- **Tabs:** five icon-only tabs along the bottom: Home, Control, Entities (every entity on the remote by type), Integrations (each with its icon and state) and Settings. Entities and Integrations each have one search and filter field.
 - **Status:** Settings, Status shows the remote's battery as a ring, its connection, charge, charger and power mode, and its model and OS.
 - **Themes:** ten themes including AMOLED Black (a pure black page). Match Phone follows the phone's light or dark mode with one light and one dark pick.
 - **Errors:** when the remote refuses a request, URUC shows the reason the remote gives. A remote that is slow to answer says so, and a press that timed out may still have worked.
